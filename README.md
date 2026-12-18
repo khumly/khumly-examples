@@ -24,15 +24,12 @@ Each folder has its own README and runs on its own.
 
 Get a key at **my.khumly.com → "API and SDK"** and keep it in `KHUMLY_API_KEY` on your server.
 
-The Node examples depend on the SDK from Khumly's own package host, so `npm install` inside a folder works today. To
-add it to your own project:
+The SDKs are on npm and PyPI. To add one to your own project:
 
 ```sh
-npm install https://agent.khumly.com/sdk/khumly-agent-latest.tgz
-pip install khumly --extra-index-url https://agent.khumly.com/pypi/simple/
+npm install @khumly/agent
+pip install khumly
 ```
-
-Coming to the registries: `npm install @khumly/agent` and `pip install khumly`. The import names are the same.
 
 ## Quick start
 

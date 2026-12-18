@@ -1,3 +1,2 @@
 # The khumly SDK is served from Khumly's own index until it is on PyPI.
---extra-index-url https://agent.khumly.com/pypi/simple/
 khumly>=0.1.0

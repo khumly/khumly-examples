@@ -10,7 +10,7 @@
   },
   "engines": { "node": ">=22.6" },
   "dependencies": {
-    "@khumly/agent": "https://agent.khumly.com/sdk/khumly-agent-latest.tgz"
+    "@khumly/agent": "^0.1.0"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
