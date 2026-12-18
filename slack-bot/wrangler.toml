@@ -1,0 +1,18 @@
+name = "khumly-slack-bot"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+# One Khumly session per Slack thread, and answers still being worked on.
+# Create it with: npx wrangler kv namespace create THREADS  (then paste the id here)
+[[kv_namespaces]]
+binding = "THREADS"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+
+# Finishes answers that took longer than 25 seconds.
+[triggers]
+crons = ["* * * * *"]
+
+# Secrets (never in this file):
+#   npx wrangler secret put KHUMLY_API_KEY
+#   npx wrangler secret put SLACK_SIGNING_SECRET
+#   npx wrangler secret put SLACK_BOT_TOKEN

@@ -1,0 +1,18 @@
+{
+  "name": "khumly-example-shopify-orders",
+  "private": true,
+  "type": "module",
+  "description": "Shopify orders/create webhook: your Khumly agent drafts the fulfilment note",
+  "scripts": {
+    "start": "node --experimental-strip-types index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": { "node": ">=22.6" },
+  "dependencies": {
+    "@khumly/agent": "https://agent.khumly.com/sdk/khumly-agent-latest.tgz"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^7.0.2"
+  }
+}

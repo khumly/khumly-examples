@@ -1,0 +1,19 @@
+{
+  "name": "khumly-example-odoo-sales-insights",
+  "private": true,
+  "type": "module",
+  "description": "Today's Odoo sales orders, analysed by your Khumly agent",
+  "scripts": {
+    "start": "node --experimental-strip-types index.ts",
+    "dry-run": "node --experimental-strip-types index.ts --dry-run",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": { "node": ">=22.6" },
+  "dependencies": {
+    "@khumly/agent": "https://agent.khumly.com/sdk/khumly-agent-latest.tgz"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^7.0.2"
+  }
+}
