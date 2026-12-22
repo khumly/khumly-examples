@@ -1,6 +1,7 @@
 {
   "name": "khumly-example-odoo-sales-insights",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "Today's Odoo sales orders, analysed by your Khumly agent",
   "scripts": {

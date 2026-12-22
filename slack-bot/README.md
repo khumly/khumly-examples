@@ -5,7 +5,7 @@ with the whole agent behind it (tools, files, plugins).
 
 - **Verified requests**: `X-Slack-Signature` (HMAC-SHA256 with the signing secret) and a timestamp no older than
   5 minutes, checked before anything else.
-- **Within Slack's 3 seconds**: the Worker acknowledges at once, posts "thinking…" in the thread, then edits that
+- **Within Slack's 3 seconds**: the worker acknowledges at once, posts "thinking…" in the thread, then edits that
   message with the answer. Answers that take longer than 25 s are finished by a one-minute cron.
 - **One Khumly session per thread** (KV, 14 days), so a thread is a conversation. A new thread is a fresh start.
 - Slack's retries are ignored (the first delivery is already being handled), bot messages too.

@@ -7,7 +7,7 @@ A small edge worker (Workers runtime, deployed with `wrangler`) that receives th
   `start over` or `/new` starts over.
 - **Text and photos.** A photo is fetched from LINE, uploaded to Khumly and sent as an image block, so customers can
   send a receipt, a product or a price list.
-- **Fast and slow answers.** The Worker answers LINE at once and waits up to 25 s for the agent, then replies with the
+- **Fast and slow answers.** The worker answers LINE at once and waits up to 25 s for the agent, then replies with the
   reply token (free). A longer task gets "Working on it…", and a one-minute cron pushes the answer when the turn
   ends. LINE's typing animation shows while it works.
 - Redelivered webhook events are handled once.

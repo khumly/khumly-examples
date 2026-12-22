@@ -1,6 +1,7 @@
 {
   "name": "khumly-example-slack-bot",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "A Slack bot that answers with your Khumly agent, as a small edge worker",
   "scripts": {

@@ -1,0 +1,30 @@
+# Khumly Agent API examples
+
+> Small, runnable integrations of the Khumly Agent API, the REST API of the user's own Khumly AI agent: Odoo, ERPNext,
+> Shopify, a LINE Official Account, Slack, Google Sheets, curl and chat-completions clients, with the official Python
+> and TypeScript SDKs. Every example runs on its own. MIT.
+
+- Start: `git clone https://github.com/khumly/khumly-examples.git`, set `KHUMLY_API_KEY` (from https://my.khumly.com/developers), run `curl/quickstart.sh`
+- Folders: curl, odoo-sales-insights, erpnext-python, google-sheets, line-oa-bridge, slack-bot, openai-compatible (chat-completions client libraries, n8n, LangChain), shopify-orders
+- SDKs: `npm install @khumly/agent`, `pip install khumly`
+- Rules: keys from the environment; webhooks verified by signature; only what the task needs is sent; the agent asks before actions with consequences
+- Cost: free to start (new accounts get starter credits); the agent's work uses Khumly credits; the API costs nothing extra in v1; prices at https://khumly.com/pricing
+- Licence: MIT for these examples; the Khumly service, API, MCP server, plugin library index, models and brand are not open source
+
+## Docs
+
+- [README](https://github.com/khumly/khumly-examples/blob/main/README.md)
+- [Examples on the docs site](https://agent.khumly.com/docs/examples)
+- [Agent API reference](https://agent.khumly.com/docs/api)
+- [OpenAPI 3.1](https://agent.khumly.com/v1/openapi.json)
+
+## Related
+
+- [Python SDK](https://github.com/khumly/khumly-python) and [TypeScript SDK](https://github.com/khumly/khumly-js)
+- [MCP connector](https://github.com/khumly/khumly-mcp)
+- [Khumly for developers](https://khumly.com/developers)
+
+## Optional
+
+- [Khumly llms.txt](https://khumly.com/llms.txt)
+- [Agent docs llms.txt](https://agent.khumly.com/llms.txt)

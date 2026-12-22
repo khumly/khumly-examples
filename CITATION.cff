@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "Khumly Agent API examples"
+abstract: "Small, runnable integrations of the Khumly Agent API: your own Khumly AI agent inside Odoo, ERPNext, Shopify, a LINE Official Account, Slack, Google Sheets, curl scripts and chat-completions clients, with the official Python and TypeScript SDKs."
+authors:
+  - name: "Khumly"
+    website: "https://khumly.com"
+    email: "hello@khumly.com"
+license: MIT
+repository-code: "https://github.com/khumly/khumly-examples"
+url: "https://agent.khumly.com/docs/examples"
+keywords:
+  - "khumly"
+  - "ai agent"
+  - "agent api"
+  - "examples"
+  - "odoo"
+  - "erpnext"
+  - "shopify"
+  - "line official account"
+  - "slack"
+  - "google sheets"

@@ -1,2 +1,1 @@
-# The khumly SDK is served from Khumly's own index until it is on PyPI.
 khumly>=0.1.0
